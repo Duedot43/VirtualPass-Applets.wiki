@@ -49,6 +49,7 @@ This must be the max number in **location**, **clone_url** and **orig_url**<br>
 The **setup** variable sets a setup program that will run when the user wants to install the program.<br>
 This is optional set it to `None` (Note the capital "N").<br>
 Or this can be set to a link containing the raw text for the program to run it must have no redirects.<br>
+NOTE: A setup program ***must*** return to `/administrator/plugin_manager/use_plugin.php` with the GET variables having the plugin name which is sent via the GET variable to your setup.php program and a variable named `setup` being `1` to not run the setup program again.<br>
 ## Location
 The **location** variable specifies where a file can be installed/uninstalled.<br>
 This variable can never be `None` it must point do a file in VirtualPass [You can see the file structure here](https://Duedot43/VirtualPass) it must also start with a `/`<br>
